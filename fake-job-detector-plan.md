@@ -7,16 +7,16 @@ Rule for this doc: each phase lists what you need to figure out and what to look
 ---
 
 ## Phase 0 — Environment setup
-- [ ] Set up a Python virtual environment for this project (don't pollute your global Python install)
-- [ ] Look up: `venv` or `conda`, and a `requirements.txt` / `pyproject.toml` for tracking dependencies
-- [ ] Decide where you'll run this — local machine, Colab, or something else — and confirm you can install packages there
+- [x] Set up a Python virtual environment for this project (don't pollute your global Python install)
+- [x] Look up: `venv` or `conda`, and a `requirements.txt` / `pyproject.toml` for tracking dependencies
+- [x] Decide where you'll run this — local machine, Colab, or something else — and confirm you can install packages there
 
 ## Phase 1 — Get and understand the data
-- [ ] Download the Kaggle EMSCAD "Real or Fake Job Postings" dataset
-- [ ] Load it into a notebook/script and actually look at it before doing anything else
-- [ ] Look up: `pandas` basics — `read_csv`, `.head()`, `.info()`, `.describe()`
-- [ ] Answer for yourself: how many columns are there, which ones are text vs. structured/categorical, how many rows are labeled fake vs. real, are there missing values?
-- [ ] Write down (in a notes file) what you notice — this becomes your "data understanding" story for interviews
+- [x] Download the Kaggle EMSCAD "Real or Fake Job Postings" dataset
+- [x] Load it into a notebook/script and actually look at it before doing anything else
+- [x] Look up: `pandas` basics — `read_csv`, `.head()`, `.info()`, `.describe()`
+- [x] Answer for yourself: how many columns are there, which ones are text vs. structured/categorical, how many rows are labeled fake vs. real, are there missing values?
+- [x] Write down (in a notes file) what you notice — this becomes your "data understanding" story for interviews
 
 ## Phase 2 — Clean and prepare the data
 - [ ] Decide what to do with missing values per column (drop the row? fill with a placeholder? depends on the column)
